@@ -22,6 +22,7 @@ public class book extends material {
         return numberOfPages;
     }
 
+
     @Override
     public void showDetail() {
         System.out.println("=== KİTAP DETAYI ===");

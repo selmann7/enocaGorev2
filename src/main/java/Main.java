@@ -178,7 +178,6 @@ public class Main {
         System.out.println();
 
 
-
         // N1 En yüksek ortalama skorl
         netflix.showBestMaterial();
 

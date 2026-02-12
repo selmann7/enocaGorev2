@@ -23,6 +23,7 @@ public class movie extends material {
     }
 
 
+
     @Override
     public void showDetail() {
         System.out.println("=== FİLM DETAYI ===");

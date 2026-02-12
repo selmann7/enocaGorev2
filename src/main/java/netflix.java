@@ -122,5 +122,6 @@ public class netflix {
         if (!found) {
             System.out.println("Bu aktörün oynadığı film bulunamadı");
         }
+
     }
 }
